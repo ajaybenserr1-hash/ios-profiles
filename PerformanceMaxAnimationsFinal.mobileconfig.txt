@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+
+        <!-- Disable Background App Refresh -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>allowBackgroundAppRefresh</key>
+            <false/>
+        </dict>
+
+        <!-- Disable Siri / Suggestions -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>allowAssistant</key>
+            <false/>
+        </dict>
+
+        <!-- Disable Analytics / Ad Tracking -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>allowDiagnosticSubmission</key>
+            <false/>
+            <key>allowAdvertisingIdentifierModification</key>
+            <false/>
+        </dict>
+
+        <!-- Force Reduce Motion OFF (keep animations) -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>reduceMotionEnabled</key>
+            <false/>
+            <key>reduceTransparencyEnabled</key>
+            <false/>
+            <key>increaseContrastEnabled</key>
+            <false/>
+        </dict>
+
+        <!-- Keep Wallpaper Motion / Parallax ON -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>allowWallpaperMotion</key>
+            <true/>
+        </dict>
+
+        <!-- Keep Live Wallpapers / Live Photos ON -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>allowLiveWallpaper</key>
+            <true/>
+        </dict>
+
+    </array>
+
+    <key>PayloadDisplayName</key>
+    <string>Performance + Max Animations</string>
+    <key>PayloadIdentifier</key>
+    <string>com.maxanimation.performance</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
